@@ -1,0 +1,8 @@
+[project]
+name = "puck-general-events"
+version = "1.0.0"
+description = "Workshop Creator for Puck and Toaster's Reskin Loader"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

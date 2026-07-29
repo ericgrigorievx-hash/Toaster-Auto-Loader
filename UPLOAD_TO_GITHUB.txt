@@ -1,0 +1,5 @@
+1. Create an empty GitHub repository.
+2. Upload every file and folder from this directory, including .github.
+3. Open Actions -> Build Windows Portable App.
+4. Download PuckGeneralEvents-Windows-x64 from Artifacts.
+5. The downloaded ZIP contains the ready application folder with PuckGeneralEvents.exe.

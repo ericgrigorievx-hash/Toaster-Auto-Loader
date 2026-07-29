@@ -1,0 +1,12 @@
+.venv/
+.runtime/
+build/
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+runtime-setup-error.txt
+*.log
+*.spec.bak
+.DS_Store
+Thumbs.db
